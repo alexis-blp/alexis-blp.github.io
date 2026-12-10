@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#0c0c0c">
+    <title>Savoir-être — Alexis Bogard</title>
+    <meta name="description" content="Rigueur, autonomie, esprit d'initiative, communication et sens du service.">
+    <link rel="preload" href="fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Savoir-être — Alexis Bogard" />
+    <meta property="og:image" content="https://alexis-blp.github.io/profile.jpg" />
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div class="spotlight" aria-hidden="true"></div>
+    <a href="#main-content" class="skip-link">Aller au contenu</a>
+    <script src="components.js"></script>
+    <site-header></site-header>
+
+    <site-nav></site-nav>
+
+    <main id="main-content">
+        <section class="softskills" aria-labelledby="professional-qualities">
+            <h2 id="professional-qualities">Qualités professionnelles</h2>
+
+            <div class="skills-grid">
+                <div class="skill-category reveal-on-scroll">
+                    <h3><span aria-hidden="true">🔍</span> Rigueur &amp; méthode</h3>
+                    <p>Diagnostic structuré en partant des couches basses (alimentation, câblage, réseau) avant de remonter vers les services. Préparer, vérifier, documenter chaque intervention : je rédige le DEX et le DAT de chaque projet.</p>
+                </div>
+
+                <div class="skill-category reveal-on-scroll">
+                    <h3><span aria-hidden="true">📚</span> Autonomie &amp; curiosité</h3>
+                    <p>Reconverti dans l'IT en partant de très peu de pratique : formation personnelle en complément de l'alternance, jusqu'à intervenir sur des projets d'infrastructure en datacenter.</p>
+                </div>
+
+                <div class="skill-category reveal-on-scroll">
+                    <h3><span aria-hidden="true">🚀</span> Esprit d'initiative</h3>
+                    <p>Force de proposition : création d'outils de suivi et de documentation, pistes d'amélioration de la sécurité identifiées pendant les projets.</p>
+                </div>
+
+                <div class="skill-category reveal-on-scroll">
+                    <h3><span aria-hidden="true">💬</span> Communication</h3>
+                    <p>Adapter un message technique à un public non spécialiste, y compris en situation d'incident. Rédaction de communications aux utilisateurs et de comptes rendus d'escalade.</p>
+                </div>
+
+                <div class="skill-category reveal-on-scroll">
+                    <h3><span aria-hidden="true">🤝</span> Sens du service</h3>
+                    <p>Plusieurs années en relation client avant l'IT : écouter, reformuler un besoin, rassurer. Un réflexe précieux face à un utilisateur bloqué.</p>
+                </div>
+
+                <div class="skill-category reveal-on-scroll">
+                    <h3><span aria-hidden="true">👥</span> Travail d'équipe</h3>
+                    <p>Coordination entre utilisateurs, support, équipes réseau et systèmes, prestataires et partenaires. Savoir solliciter la bonne personne au bon moment.</p>
+                </div>
+            </div>
+
+            <p class="section-intro" class="mt-2">Recommandations de mes responsables et collègues disponibles sur demande.</p>
+        </section>
+    </main>
+
+    <site-footer></site-footer>
+</body>
+</html>

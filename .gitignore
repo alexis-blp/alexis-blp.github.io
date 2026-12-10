@@ -1,0 +1,30 @@
+# Secrets et variables d'environnement
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Outils et éditeurs
+.vscode/
+.idea/
+node_modules/
+
+# Documents personnels ou confidentiels (ne jamais publier)
+*.pdf
+*.docx
+*.xlsx
+*.csv
+
+# Fichiers système, sauvegardes et journaux
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp
+*~
+*.log
+*.map

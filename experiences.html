@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#0c0c0c">
+    <title>Expériences — Alexis Bogard</title>
+    <meta name="description" content="Parcours professionnel d'Alexis Bogard : administration systèmes et réseaux à la MNT, parcours commercial.">
+    <link rel="preload" href="fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Expériences — Alexis Bogard" />
+    <meta property="og:image" content="https://alexis-blp.github.io/profile.jpg" />
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div class="spotlight" aria-hidden="true"></div>
+    <a href="#main-content" class="skip-link">Aller au contenu</a>
+    <script src="components.js"></script>
+    <site-header></site-header>
+
+    <site-nav></site-nav>
+
+    <main id="main-content">
+        <section class="experiences" aria-labelledby="career-path">
+            <h2 id="career-path">Parcours professionnel</h2>
+            <p class="section-intro">À la MNT : 1 190 demandes traitées, la moitié en moins de 24 h et les demandes d'accès en 20 minutes (médiane).</p>
+
+            <article class="experience-card featured reveal-on-scroll">
+                <div class="exp-header">
+                    <div class="exp-logo">
+                        <img src="mnt-logo.png" alt="MNT — Groupe VYV">
+                    </div>
+                    <div class="exp-title-block">
+                        <h3>Administrateur Infrastructures Systèmes — Alternance</h3>
+                        <p class="company">MNT — Mutuelle Nationale Territoriale (Groupe VYV)</p>
+                        <p class="exp-date">10/2026 — Aujourd'hui</p>
+                    </div>
+                    <div class="exp-location">
+                        <span><span aria-hidden="true">📍</span> Paris · Hybride</span>
+                    </div>
+                </div>
+                <div class="exp-details">
+                    <p><strong>Formation :</strong> Bachelor Administrateur Systèmes, Réseaux et Bases de données — IGENSIA Tech (IPI)</p>
+                    <p><strong>3e période — Répartition :</strong> 50 % infrastructure Windows, 50 % exploitation réseau</p>
+                    <p><strong>Missions et projets :</strong></p>
+                    <ul>
+                        <li>Déploiement de VM Windows et Linux par template sous VMware vSphere (adressage IP, DNS, câblage SAN)</li>
+                        <li>Administration d'Entra ID, gestion des comptes et habilitations des utilisateurs et des administrateurs</li>
+                        <li>Sécurisation des comptes : Windows LAPS par GPO sur l'ensemble des serveurs, Entra Password Protection</li>
+                        <li>Collecte des journaux Windows pour le SOC (GPO, collecteur, abonnements) et traitement des CVE sur serveurs et postes</li>
+                        <li>Administration de Microsoft Teams Phone et du centre de contacts Eloquant</li>
+                        <li>Publication de l'application mobile adhérents sur Google Play et l'App Store</li>
+                        <li>En cours : PoC Proxmox comme alternative à VMware · rédaction des DEX et DAT de chaque projet</li>
+                    </ul>
+                </div>
+                <div class="tags">
+                    <span>VMware vSphere</span>
+                    <span>Entra ID</span>
+                    <span>Active Directory</span>
+                    <span>Windows Server</span>
+                    <span>Teams Phone</span>
+                    <span>Eloquant</span>
+                    <span>PowerShell</span>
+                    <span>LAPS</span>
+                    <span>Proxmox</span>
+                    <span>SOC</span>
+                </div>
+            </article>
+
+            <article class="experience-card featured reveal-on-scroll">
+                <div class="exp-header">
+                    <div class="exp-logo">
+                        <img src="mnt-logo.png" alt="MNT — Groupe VYV">
+                    </div>
+                    <div class="exp-title-block">
+                        <h3>Technicien Systèmes &amp; Réseaux — Alternance</h3>
+                        <p class="company">MNT — Mutuelle Nationale Territoriale (Groupe VYV)</p>
+                        <p class="exp-date">09/2024 — 09/2026</p>
+                    </div>
+                    <div class="exp-location">
+                        <span><span aria-hidden="true">📍</span> Paris · Hybride</span>
+                    </div>
+                </div>
+                <div class="exp-details">
+                    <p><strong>Formation :</strong> Technicien Systèmes, Réseaux et Sécurité (Bac+2, RNCP niveau 5) — IGENSIA Tech (IPI)</p>
+                    <p><strong>1re période — Centre de Relation Utilisateurs (support N1/N2) :</strong></p>
+                    <ul>
+                        <li>Support N1/N2 de 1 500 utilisateurs : incidents, habilitations, droits Active Directory (GLPI, iTop)</li>
+                        <li>Préparation des postes des nouveaux arrivants, migration Windows 11, MFA et BitLocker</li>
+                        <li>Correction des vulnérabilités sur les postes via Intune</li>
+                    </ul>
+                    <p><strong>2e période — Équipe Réseaux Exploitation :</strong></p>
+                    <ul>
+                        <li>Supervision quotidienne des agences, des liens et des équipements Meraki, diagnostic d'incidents</li>
+                        <li>Participation au déploiement d'un réseau d'administration Out-of-Band en datacenter (6 mois)</li>
+                        <li>Refonte du Wi-Fi invités, remplacement des hôtes ESXi du site de secours</li>
+                        <li>Déménagements techniques d'agences</li>
+                    </ul>
+                </div>
+                <div class="tags">
+                    <span>Active Directory</span>
+                    <span>Intune</span>
+                    <span>GLPI</span>
+                    <span>iTop</span>
+                    <span>Cisco</span>
+                    <span>Meraki</span>
+                    <span>VMware ESXi</span>
+                    <span>ITIL</span>
+                </div>
+            </article>
+
+            <section class="timeline-section" aria-labelledby="key-projects-mnt">
+            <h2 id="key-projects-mnt">Projets clés — MNT</h2>
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <div class="timeline-content reveal-on-scroll">
+                            <h3>Réseau d'administration Out-of-Band</h3>
+                            <p class="timeline-date">2025-2026 · 6 mois</p>
+                            <p>Réseau d'administration indépendant de la production, pour garder la main sur les équipements critiques même en cas de panne, dans le cadre du règlement DORA. Préparation des switches Cisco, mise en stack, LACP, migration progressive des équipements, documentation complète.</p>
+                        </div>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-content reveal-on-scroll">
+                            <h3>Refonte des accès Wi-Fi invités</h3>
+                            <p class="timeline-date">2025-2026</p>
+                            <p>Séparation des usages internes et visiteurs : création des comptes en masse, purge automatique des comptes inactifs, plages horaires d'accès, procédure d'administration mise à jour.</p>
+                        </div>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-content reveal-on-scroll">
+                            <h3>Environnement de reprise d'activité</h3>
+                            <p class="timeline-date">2026</p>
+                            <p>Remplacement des hôtes ESXi du datacenter de secours : câblage, décommissionnement des anciens serveurs, intégration au cluster et création des machines virtuelles.</p>
+                        </div>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-content reveal-on-scroll">
+                            <h3>Correction de vulnérabilités critiques</h3>
+                            <p class="timeline-date">2025-2026</p>
+                            <p>Analyse des CVE (jusqu'à 9,8/10 en CVSS) et déploiement automatisé du correctif via Intune sur les postes concernés, avec vérification de conformité.</p>
+                        </div>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-content reveal-on-scroll">
+                            <h3>Déménagement d'agence</h3>
+                            <p class="timeline-date">11/2025</p>
+                            <p>Intervention en autonomie pour l'installation d'une agence commune : postes de travail, intégration du routeur et du switch dans la baie existante, brassage, borne Wi-Fi, tests applicatifs.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <h2 class="mt-3">Parcours commercial</h2>
+            <p class="section-intro">Avant ma reconversion, plusieurs années côté business, en relation client et en prospection, dont deux alternances dans le secteur IT et la cybersécurité.</p>
+
+            <article class="experience-card reveal-on-scroll">
+                <div class="exp-header">
+                    <div class="exp-title-block">
+                        <h3>Ingénieur commercial — Alternance</h3>
+                        <p class="company">Hunik Group</p>
+                        <p class="exp-date">09/2023 — 03/2024</p>
+                    </div>
+                    <div class="exp-location">
+                        <span><span aria-hidden="true">📍</span> Ivry-sur-Seine</span>
+                    </div>
+                </div>
+                <div class="exp-details">
+                    <p>Renfort commercial pour des filiales du groupe : éditeur d'ERP de gestion à l'affaire et agence marketing digitale.</p>
+                    <ul>
+                        <li>Prospection à partir d'une base de données et reporting commercial</li>
+                        <li>Fidélisation et suivi clients</li>
+                    </ul>
+                </div>
+                <div class="tags">
+                    <span>Prospection</span>
+                    <span>ERP</span>
+                    <span>Reporting</span>
+                </div>
+            </article>
+
+            <article class="experience-card reveal-on-scroll">
+                <div class="exp-header">
+                    <div class="exp-title-block">
+                        <h3>Business Developer — Alternance</h3>
+                        <p class="company">Formind — Cabinet de conseil en cybersécurité</p>
+                        <p class="exp-date">09/2022 — 07/2023</p>
+                    </div>
+                    <div class="exp-location">
+                        <span><span aria-hidden="true">📍</span> Issy-les-Moulineaux</span>
+                    </div>
+                </div>
+                <div class="exp-details">
+                    <ul>
+                        <li>Développement d'un portefeuille clients (secteurs transport et banque)</li>
+                        <li>Création et animation d'une communauté d'indépendants</li>
+                        <li>Représentation du cabinet sur le terrain et lors de salons professionnels</li>
+                    </ul>
+                </div>
+                <div class="tags">
+                    <span>Cybersécurité</span>
+                    <span>Business development</span>
+                    <span>Salons</span>
+                </div>
+            </article>
+
+            <article class="experience-card reveal-on-scroll">
+                <div class="exp-header">
+                    <div class="exp-title-block">
+                        <h3>Commercial — Alternance</h3>
+                        <p class="company">Rhoni Group — Nettoyage de bureaux d'entreprise</p>
+                        <p class="exp-date">09/2021 — 08/2022</p>
+                    </div>
+                    <div class="exp-location">
+                        <span><span aria-hidden="true">📍</span> Brignais</span>
+                    </div>
+                </div>
+                <div class="exp-details">
+                    <p>Premières expériences : stages commerciaux chez OREM-ASTRE (2021) et ALVS (2019).</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="education-section" aria-labelledby="education">
+            <h2 id="education">Formation</h2>
+            <article class="education-item">
+                <h3>Bachelor Administrateur Systèmes, Réseaux et Bases de données — Réseaux, Cloud &amp; Cybersécurité</h3>
+                <p class="edu-detail">IGENSIA Tech (IPI Paris) — 2026-2027, en cours</p>
+                <p>Bac+3 — RNCP niveau 6 — En alternance à la MNT</p>
+                <p>Systèmes Windows et Linux · Architecture réseau · Virtualisation et cloud · Cybersécurité · Supervision et maintien en conditions opérationnelles</p>
+            </article>
+            <article class="education-item">
+                <h3>Technicien Systèmes, Réseaux et Sécurité (TSRS)</h3>
+                <p class="edu-detail">IGENSIA Tech (IPI Paris) — 2024-2026 — Programme « Technicien Supérieur en Technologies Numériques »</p>
+                <p>Bac+2 — RNCP niveau 5 — 959 heures en apprentissage à la MNT</p>
+                <p>Systèmes Windows et Linux · Infrastructures réseau · Active Directory · Virtualisation · Support N1/N2 · Sécurisation des infrastructures</p>
+            </article>
+            <article class="education-item">
+                <h3>Master Ingénieur d'Affaires en Hautes Technologies</h3>
+                <p class="edu-detail">Euridis Business School — 2021-2024</p>
+            </article>
+            <article class="education-item">
+                <h3>Bachelor Marketing et Développement</h3>
+                <p class="edu-detail">INSEEC (OMNES Education) — 2020-2021</p>
+            </article>
+            <article class="education-item">
+                <h3>DUT Techniques de Commercialisation</h3>
+                <p class="edu-detail">IUT de Roanne — 2017-2019</p>
+            </article>
+        </section>
+    </main>
+
+    <site-footer></site-footer>
+</body>
+</html>

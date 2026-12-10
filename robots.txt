@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alexis-blp.github.io/sitemap.xml

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#0c0c0c">
+    <title>Contact — Alexis Bogard</title>
+    <meta name="description" content="Contacter Alexis Bogard.">
+    <link rel="preload" href="fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Contact — Alexis Bogard" />
+    <meta property="og:image" content="https://alexis-blp.github.io/profile.jpg" />
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div class="spotlight" aria-hidden="true"></div>
+    <a href="#main-content" class="skip-link">Aller au contenu</a>
+    <script src="components.js"></script>
+    <site-header></site-header>
+
+    <site-nav></site-nav>
+
+    <main id="main-content">
+        <section class="contact" aria-labelledby="contact-me">
+            <h2 id="contact-me">Me contacter</h2>
+            <p class="section-intro">Une opportunité, une question technique ou simplement l'envie d'échanger ? N'hésitez pas à me contacter.</p>
+
+            <div class="contact-alternatives">
+                <div class="contact-methods">
+                    <div class="contact-method">
+                        <span class="method-icon"><span aria-hidden="true">💼</span></span>
+                        <div class="method-info">
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/alexis-bogard/" target="_blank" rel="noopener">linkedin.com/in/alexis-bogard</a>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <span class="method-icon"><span aria-hidden="true">🐙</span></span>
+                        <div class="method-info">
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/alexis-blp" target="_blank" rel="noopener">github.com/alexis-blp</a>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <span class="method-icon"><span aria-hidden="true">📍</span></span>
+                        <div class="method-info">
+                            <h4>Localisation</h4>
+                            <p>Paris et Île-de-France</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <site-footer></site-footer>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#0c0c0c">
+    <title>Compétences — Alexis Bogard</title>
+    <meta name="description" content="Compétences techniques : Windows Server, Active Directory, VMware, Cisco, Intune, supervision, sécurité.">
+    <link rel="preload" href="fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Compétences — Alexis Bogard" />
+    <meta property="og:image" content="https://alexis-blp.github.io/profile.jpg" />
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div class="spotlight" aria-hidden="true"></div>
+    <a href="#main-content" class="skip-link">Aller au contenu</a>
+    <script src="components.js"></script>
+    <site-header></site-header>
+
+    <site-nav></site-nav>
+
+    <main id="main-content">
+        <section class="competences" aria-labelledby="technical-skills">
+            <h2 id="technical-skills">Compétences techniques</h2>
+
+            <div class="skills-grid">
+                <div class="skill-category reveal-on-scroll">
+                    <h3><span aria-hidden="true">🪟</span> Systèmes</h3>
+                    <ul>
+                        <li>Windows 10 / 11</li>
+                        <li>Windows Server</li>
+                        <li>Linux (Debian)</li>
+                        <li>Déploiement de postes (image, domaine, GPO)</li>
+                        <li>Maintenance et diagnostic</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category reveal-on-scroll">
+                    <h3><span aria-hidden="true">👤</span> Identités &amp; accès</h3>
+                    <ul>
+                        <li>Active Directory (OU, groupes, GPO)</li>
+                        <li>Microsoft Entra ID</li>
+                        <li>Microsoft Intune</li>
+                        <li>Windows LAPS, Entra Password Protection</li>
+                        <li>Habilitations et cycle de vie des comptes</li>
+                        <li>Principe du moindre privilège</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category reveal-on-scroll">
+                    <h3><span aria-hidden="true">🖥️</span> Virtualisation</h3>
+                    <ul>
+                        <li>VMware vSphere / ESXi</li>
+                        <li>Déploiement de VM par template (Windows / Linux)</li>
+                        <li>Proxmox VE (PoC en cours)</li>
+                        <li>Hyper-V</li>
+                        <li>VirtualBox</li>
+                        <li>Plan de continuité / reprise d'activité</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category reveal-on-scroll">
+                    <h3><span aria-hidden="true">🔐</span> Sécurité</h3>
+                    <ul>
+                        <li>Traitement des CVE sur serveurs et postes (CVSS)</li>
+                        <li>MFA par clé physique (YubiKey)</li>
+                        <li>Chiffrement BitLocker</li>
+                        <li>Journalisation Windows vers le SOC (WEF)</li>
+                        <li>Windows Defender, pare-feu, pfSense</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="skills-grid" class="mt-2">
+                <div class="skill-category reveal-on-scroll">
+                    <h3><span aria-hidden="true">🌐</span> Réseau</h3>
+                    <ul>
+                        <li>Switches Cisco (IOS XE)</li>
+                        <li>Stack, LACP / Port-Channel, trunk</li>
+                        <li>VLAN, TCP/IP, DHCP, DNS</li>
+                        <li>Cisco Meraki, Wi-Fi</li>
+                        <li>Baies, brassage, étiquetage</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category reveal-on-scroll">
+                    <h3><span aria-hidden="true">📈</span> Supervision</h3>
+                    <ul>
+                        <li>Zabbix</li>
+                        <li>Grafana</li>
+                        <li>Prometheus</li>
+                        <li>Suivi des liens et des agences</li>
+                        <li>Certificats (dont wildcard) et noms de domaine</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category reveal-on-scroll">
+                    <h3><span aria-hidden="true">🎫</span> ITSM &amp; support</h3>
+                    <ul>
+                        <li>iTop</li>
+                        <li>GLPI</li>
+                        <li>Bonnes pratiques ITIL</li>
+                        <li>Qualification et escalade d'incidents</li>
+                        <li>Documentation : DEX, DAT, procédures</li>
+                        <li>Support N1 / N2</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category reveal-on-scroll">
+                    <h3><span aria-hidden="true">📞</span> Téléphonie &amp; outils</h3>
+                    <ul>
+                        <li>Microsoft Teams Phone</li>
+                        <li>Eloquant (centre de contacts)</li>
+                        <li>PowerShell (déploiement de scripts)</li>
+                        <li>Microsoft 365 / Exchange</li>
+                        <li>MobaXterm, PuTTY</li>
+                        <li>TeamViewer, DameWare</li>
+                        <li>Google Play Console, App Store Connect</li>
+                        <li>Cisco Packet Tracer</li>
+                        <li>AWS (notions)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="tools-section" aria-labelledby="tools-platforms">
+            <h2 id="tools-platforms">Outils &amp; plateformes</h2>
+            <div class="tools-grid">
+                <span class="tool-tag">Active Directory</span>
+                <span class="tool-tag">Entra ID</span>
+                <span class="tool-tag">Intune</span>
+                <span class="tool-tag">Windows Server</span>
+                <span class="tool-tag">Debian</span>
+                <span class="tool-tag">VMware vSphere</span>
+                <span class="tool-tag">ESXi</span>
+                <span class="tool-tag">Proxmox VE</span>
+                <span class="tool-tag">Hyper-V</span>
+                <span class="tool-tag">Cisco IOS XE</span>
+                <span class="tool-tag">Meraki</span>
+                <span class="tool-tag">pfSense</span>
+                <span class="tool-tag">Zabbix</span>
+                <span class="tool-tag">Grafana</span>
+                <span class="tool-tag">Prometheus</span>
+                <span class="tool-tag">iTop</span>
+                <span class="tool-tag">GLPI</span>
+                <span class="tool-tag">Teams Phone</span>
+                <span class="tool-tag">Eloquant</span>
+                <span class="tool-tag">PowerShell</span>
+                <span class="tool-tag">Microsoft 365</span>
+                <span class="tool-tag">Exchange</span>
+                <span class="tool-tag">Windows LAPS</span>
+                <span class="tool-tag">BitLocker</span>
+                <span class="tool-tag">YubiKey</span>
+                <span class="tool-tag">Packet Tracer</span>
+                <span class="tool-tag">MobaXterm</span>
+            </div>
+        </section>
+
+        <section class="certifications" aria-labelledby="certifications">
+            <h2 id="certifications">Formations certifiantes</h2>
+            <div class="cert-grid">
+                <div class="cert-card reveal-on-scroll">
+                    <div class="cert-badge"><span aria-hidden="true">🏅</span></div>
+                    <div class="cert-info">
+                        <h3>CCNA : Switching, Routing &amp; Wireless Essentials (SRWE)</h3>
+                        <p class="cert-issuer">Cisco Networking Academy — badge numérique</p>
+                        <p class="cert-date">2026</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="languages-section" aria-labelledby="languages">
+            <h2 id="languages">Langues</h2>
+            <div class="languages-grid">
+                <div class="language-item">
+                    <span class="lang-flag"><span aria-hidden="true">🇫🇷</span></span>
+                    <span class="lang-name">Français</span>
+                    <span class="lang-level">Langue maternelle</span>
+                </div>
+                <div class="language-item">
+                    <span class="lang-flag"><span aria-hidden="true">🇬🇧</span></span>
+                    <span class="lang-name">Anglais</span>
+                    <span class="lang-level">Professionnel (B2)</span>
+                </div>
+                <div class="language-item">
+                    <span class="lang-flag"><span aria-hidden="true">🇪🇸</span></span>
+                    <span class="lang-name">Espagnol</span>
+                    <span class="lang-level">Notions</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <site-footer></site-footer>
+</body>
+</html>
